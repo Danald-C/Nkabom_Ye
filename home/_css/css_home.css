@@ -1,0 +1,28 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* .page-wrapper #page-main #page-body article#feed section#body{ */
+.page-wrapper #page-main #page-body article#feed section#body ul{
+    display: none;
+    background-color: #fff;
+    /* padding: 20px; */
+    height: 0;
+	overflow: auto;
+	/* white-space: nowrap; */
+}
+/* .page-wrapper #page-main #page-body article#feed section#body div{ */
+.page-wrapper #page-main #page-body article#feed section#body ul li{
+    /* padding: 10px; */
+    /* margin-bottom: 15px;
+    border: 1px solid red; */
+    /* height: 900px; */
+}
+.page-wrapper #page-main #page-body article#feed section#body ul li section{
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.page-wrapper #page-main #page-body article#feed section#body ul li section div{
+    border: 1px solid #ccc;
+    padding: 10px;
+}

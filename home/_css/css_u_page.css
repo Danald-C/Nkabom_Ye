@@ -1,0 +1,210 @@
+
+/* USER PAGE */
+/* div#org-sections div#sec-1{
+	width: 30%;
+} */
+
+div#page-0 div#u-page ul#all-orgs li{
+    float: left;
+	margin: 0 10px 10px 0;
+}
+div#page-0 div#u-page span.caption{
+	display: inline-block;
+	padding: 10px;
+}
+div#page-0 div#u-page ul#all-orgs a{
+	background-color: #cce6ff;
+	display: block;
+	padding: 10px;
+	border: 1px solid #3399ff;
+	transition: .6s;
+}
+div#page-0 div#u-page ul#all-orgs a:hover,
+div#page-0 div#u-page ul#all-orgs a.selected{
+	background-color: #99ccff;
+}
+
+div#org-sections div#sec-2{
+	display: none;
+}
+div#org-sections div#sec-2 div#org-opt-2{
+	padding: 10px;
+}
+div#org-sections div#sec-2 div#org-opt-2 div.lvls-sec{
+	padding: 10px;
+	border: 1px solid #3399ff;
+}
+
+div#org-sections div#sec-2 div#org-opt-2 div#grps div#grps-caption{
+	padding: 10px;
+	border: 1px solid #3399ff;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list div#waiting div#list-body a.btn.orange{
+	display: none;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list div.mem-list-wrapper{
+	margin-bottom: 10px;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list strong.caption{
+	display: block;
+	padding: 10px;
+	border: 1px solid #6c757d;
+	cursor: pointer;
+	transition: .6s;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list strong.caption:hover,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list strong.caption.open{
+	background-color: #6c757d;
+	color: #fff;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list div#list-body{
+	padding: 10px;
+	border: 1px solid #6c757d;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list div#list-body div.mems-list{
+	height: 0;
+	overflow: hidden;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list div#list-body span#count{
+	display: inline-block;
+	padding: 10px;
+	border: 1px solid #6c757d;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list div#list-body div.mems-disp-state{
+	display: inline-block;
+}
+
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-map{
+	padding: 10px;
+	border: 1px solid #0033cc;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-map div.map-tree{
+	display: inline-block;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-map div.map-tree div{
+	padding: 10px;
+	border: 1px solid #ccc;
+}
+
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#map-grps.universal-tabs-body-frame ul li.map-lvl{
+	float: left;
+	padding: 10px;
+	border: 1px solid #ffcc99;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#map-grps.universal-tabs-body-frame ul li.map-lvl a{
+	display: inline-block;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#map-grps.universal-tabs-body-frame ul li.map-lvl ul li{
+	padding: 10px;
+	border: 1px solid red;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#map-grps.universal-tabs-body-frame ul li.map-lvl ul li:nth-child(2){
+	height: 500px;
+	overflow: auto;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#map-grps.universal-tabs-body-frame ul#map-wrapper li#curr-lvl div{
+	background-color: #668cff;
+	color: #fff;
+	padding: 10px;
+	border: 1px solid #0033cc;
+}
+
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div.transfer-grps{
+	margin-bottom: 10px;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#inspect-selection{
+	background-color: #ffcc99;
+	padding: 10px;
+	border: 1px solid rgb(100, 66, 2);
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#mems-wrapper{
+	padding: 10px;
+	border: 1px solid rgb(100, 66, 2);
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#inspect-selection div.select-container,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#inspect-selection h3{
+	background-color: #fff;
+	padding: 10px;
+	border: 1px solid #ccc;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#inspect-selection,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#set-sides a.btn.green,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#mems-from{
+	display: none;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#set-sides div span{
+	display: inline-block;
+	padding: 10px;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved{
+	padding: 10px;
+	border: 1px solid #444;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress{
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body{
+	margin: 0;
+}
+
+
+/* div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div.universal-tabs-body-frame div#grp-mems-list div.mem-list-wrapper ul.wrap-list li.mem-row{ */
+div#org-sections div#sec-2 div#org-opt-2 div#grps ul#wrap-list li.mem-row{
+	display: inline-block;
+	/* float: left; */
+	margin: 0 5px 10px 0;
+    margin-bottom: 10px;
+    border: 1px solid green;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li ul.wrap-list li.mem-row{
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li ul.wrap-list li.mem-row aside.one div.two div.mem-opts{
+	display: inline-block;
+	width: 65%;
+	border: 1px solid #000;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li ul.wrap-list li.mem-row aside.one div.two div.mem-opts a.clear-mem{
+	display: inline-block;
+	width: 10%;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li ul.wrap-list li.mem-row aside.one div.two div.mem-opts span.opts{
+	padding: 5px;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li ul.wrap-list li.mem-row aside.one div.two div.mem-opts span.opts:nth-child(1){
+	background-color: orange;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress div.from-cap{
+	background-color: #ffe0b3;
+	border: 1px solid #995c00;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li div.to-cap{
+	background-color: #ffffb3;
+	border: 1px solid #808000;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress div.from-cap,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li div.to-cap{
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress div.from-cap span,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li div.to-cap span{
+	padding: 10px;
+	display: inline-block;
+	cursor: pointer;
+	transition: .6s;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body{
+	border: 1px solid #995c00;
+	padding: 10px;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li ul.wrap-list{
+	margin-bottom: 15px;
+	padding: 10px;
+	border: 1px solid #808000;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress div.from-cap span:hover,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress div.from-cap span.open{
+	background-color: #995c00;
+}
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li div.to-cap span:hover,
+div#org-sections div#sec-2 div#org-opt-2 div#grps section.universal-tabs-body div#transfer-grps.universal-tabs-body-frame div#approved-selection div#all-approved div.each-trans-progress ul.from-body li div.to-cap span.open{
+	background-color: #808000;
+}

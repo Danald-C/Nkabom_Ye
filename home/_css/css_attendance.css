@@ -1,0 +1,302 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li{
+	margin-bottom: 10px;
+	border: 1px solid #444;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.heading{
+	background-color: rgba(232, 240, 186, .8);
+	padding: 10px;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body{
+	padding: 10px;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div.session{
+	background-color: rgba(255, 255, 255, .5);
+	margin-bottom: 10px;
+	padding: 10px;
+	border: 1px solid #ccc;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell{
+	display: inline-block;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell:nth-child(1){
+	width: 20%;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell:nth-child(2){
+	width: 60%;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell:nth-child(3){
+	width: 5%;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell:nth-child(4){
+	width: 15%;
+	/* background-color: red; */
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell span,
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell img{
+	display: inline-block;
+	margin-right: 5px;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div a.att-sel{
+	background-color: #fff;
+	color: #fff;
+	margin-right: 10px;
+	padding: 5px;
+	transition: .6s;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.heading a.att-sel{
+	border: 1px solid red;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell a.att-sel{
+	border: 1px solid #ff9999;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.heading a.att-sel:hover,
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.heading a.att-sel.selected{
+	background-color: red;
+	color: red;
+}
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell a.att-sel:hover,
+.page-wrapper #page-main #page-body #mems-middle div.block:nth-child(1) ul li div.body div div.cell a.att-sel.selected{
+	background-color: #ff9999;
+	color: #ff9999;
+}
+
+.page-wrapper #page-main #page-body #mems-top div#prime-controls-3 div#atts div#set-3 a.check,
+.page-wrapper #page-main #page-body #mems-top div#prime-controls-3 div#atts div#set-3 span.check{
+	background-color: red;
+	color: #fff;
+	padding: 10px;
+	transition: .6s;
+}
+.page-wrapper #page-main #page-body #mems-top div#prime-controls-3 div#atts div#set-3 a.check.selected,
+.page-wrapper #page-main #page-body #mems-top div#prime-controls-3 div#atts div#set-3 span.check.selected{
+	background-color: green;
+}
+.page-wrapper #page-main #page-body #mems-top div#prime-controls-3 div#atts div#set-3 span.check{
+	display: none;
+}
+
+
+/* DISPLAY ATTENDANCE IN SHEET */
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3){
+	/* height: 600px; */
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list{
+	/* border: 2px solid red; */
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row{
+	margin-bottom: 10px;
+	width: 100%;
+	/* display: flex; */
+	transition: 1s;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row.selected{
+	background-color: #99b3ff;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row.hide{
+	display: none;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-sides{
+	/* flex-direction: column; */
+	float: left;
+	/* display: inline-block; */
+	/* margin-right: 20px; */
+	padding: 10px;
+	height: 320px;
+	border: 1px solid #ccc;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li div.mem-sides:last-child{
+	/* margin-right: 0; */
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-left{
+	/* width: 30%; */
+	width: 270px;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right{
+	/* width: 70%; */
+	width: auto;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity{
+	float: left;
+	/* display: inline-block; */
+	margin-right: 20px;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity:last-child{
+	margin-right: 0;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-indicator,
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state{
+	background-color: #fff;
+	/* width: 6%; */
+	padding: 10px;
+	border: 1px solid #ccc;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-data{
+	/* width: 90%; */
+	width: 500px;
+	/* height: 280px; */
+	height: 300px;
+	overflow: auto;
+	/* overflow-x: auto; */
+	white-space: nowrap;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state{
+	margin: 0 30px;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state,
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state{
+	display: inline-block;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state{
+	margin-right: 30px;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state:last-child{
+	margin-right: 0;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-indicator span.mem-active-state{
+	/* display: inline-block; */
+	display: block;
+	/* margin: 0 15px 0 15px; */
+	margin: 30px 0;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-indicator span.mem-active-state,
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state{
+	padding: 10px;
+	opacity: .2;
+	border-radius: 50%;
+	cursor: pointer;
+	transition: .6s;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-indicator span.mem-active-state.selected,
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state:hover,
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state.selected{
+	opacity: 1;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-indicator span.mem-active-state:nth-child(1),
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state:nth-child(1){
+	background-color: #1aff66;
+	border: 2px solid #009933;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-indicator span.mem-active-state:nth-child(2),
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state:nth-child(2){
+	background-color: #ffff1a;
+	border: 2px solid #b3b300;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-indicator span.mem-active-state:nth-child(3),
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state:nth-child(3){
+	background-color: #ffc266;
+	border: 2px solid #cc7a00;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) li.mem-row div.mem-right div.activity-indicator span.mem-active-state:nth-child(4),
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-state span.mem-active-state:nth-child(4){
+	background-color: #ff4d4d;
+	border: 2px solid #ff0000;
+}
+
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-presence strong{
+	background-color: #fff;
+	padding: 15px;
+	opacity: .2;
+	cursor: pointer;
+	transition: .6s;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-presence strong:nth-child(1){
+	color: green;
+	border: green solid 1px;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-presence strong:nth-child(2){
+	color: red;
+	border: red solid 1px;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-presence strong:hover,
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#atts.block.disp-opts div#set-4 div div#activity-presence strong.selected{
+	opacity: 1;
+}
+
+
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column{
+	/* float: left; */
+	display: inline-block;
+	background-color: rgba(255, 255, 255, .6);
+	padding: 10px;
+	margin-right: 15px;
+	border: 1px solid #ccc;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column:last-child{
+	margin-right: 0;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column.selected{
+	background-color: blanchedalmond;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column *{
+	/* display: block; */
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column strong.att-date{
+	padding: 5px;
+	transition: .6s;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column strong.att-date:hover,
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column.selected strong.att-date{
+	background-color: orange;
+	cursor: pointer;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column strong.att-date,
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess,
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session span{
+	display: block;
+	/* clear: both; */
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess{
+	margin: 50px 0;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column,
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session{
+	/* float: left; */
+	display: inline-block;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session span{
+	width: 50px;
+	margin-right: 5px;
+	padding: 5px;
+	text-align: center;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session span.sess{
+	font-size: .7.5em;
+	border: 1px solid #ccc;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session span.sess.on{
+	cursor: pointer;
+	transition: .6s;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session span:nth-child(2){
+	font-size: 1.5em;
+	height: 60px;
+	padding-top: 10px;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column div.info-wrapper{
+	/* margin-top: 50px; */
+	height: 30px;
+	/* padding: 5px; */
+	border: 1px solid #eee;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column div.info-wrapper a{
+	/* display: none; */
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column div.info-wrapper.selected,
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session span.sess.on:hover,
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session span.sess.on.selected{
+	background-color: #ff9999;
+	border: 1px solid red;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column div.info-wrapper.selected,
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column ul.att-sess li.session span.sess{
+	padding: 5px;
+}
+.page-wrapper #page-main #page-body div#mems-middle div.block:nth-child(3) ul#wrap-list li.mem-row div.column div.info-wrapper.selected a{
+	float: left;
+	/* display: inline-block; */
+	/* display: inline; */
+}

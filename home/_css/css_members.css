@@ -1,0 +1,59 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-1{
+	display: flex;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-1 div.block{
+	flex-direction: column;
+	margin-right: 10px;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-1 div.block span.list-count{
+	/* display: inline-block; */
+	background-color: #fff;
+	padding: 10px;
+	border: 1px solid #ccc;
+}
+
+
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div.block.disp-opts div#arrow{
+	background-repeat: no-repeat;
+	background-position: 5px;
+	/* background-size: 80px; */
+	padding: 40px 30px;
+	cursor: pointer;
+	/* transition: .1s; */
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div.block.disp-opts div#arrow.exit{
+	background-image: url('../_assets/Arrow_1_1.png');
+	border: 1px solid red;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div.block.disp-opts div#arrow.exit:hover,
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div.block.disp-opts div#arrow.exit.on{
+	background-image: url('../_assets/Arrow_1_2.png');
+	border: 1px solid red;
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div.block.disp-opts div#arrow.enter{
+	background-image: url('../_assets/Arrow_2.png');
+	border: 1px solid #1aa71a;
+}
+/* .page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div.block.mems-opts div#arrow.enter:hover,
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div.block.mems-opts div#arrow.enter.on{
+	background-image: url('../_assets/Arrow_1_2.png');
+} */
+ 
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#mems{
+	/* display: flex; */
+}
+.page-wrapper #page-main #page-body div#mems-top div#prime-controls-3 div#mems *{
+	display: inline-block;
+	/* flex-direction: column; */
+}
+
+
+.page-wrapper #page-main #page-body div#mems-middle div.block.mems-list ul#wrap-list li{
+	display: inline-block;
+	/* float: left; */
+	margin: 0 5px 10px 0;
+}
